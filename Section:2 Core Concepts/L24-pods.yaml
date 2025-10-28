@@ -1,0 +1,14 @@
+apiversion: v1
+kind: Pod #P should be capital
+metadata:
+  name: nginx
+  labels:
+    section: 2
+    lecture: 24
+    app: nginx
+    type: frontend
+
+spec:
+  containers:
+  - name: nginx
+    image: nginx
